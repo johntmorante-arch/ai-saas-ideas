@@ -1,5 +1,24 @@
-# Job quotes for small 3D-print shops
+# 20-print-queue
 
-Home print farms quoting one-off parts. Covers machine time on every job.
+Quotes a print job.
 
-Quick start: `npm install && node server.js`, then open http://localhost:3000
+## Sample output
+
+```
+Quote: $15.40
+```
+
+## Run locally
+
+```bash
+cd 20-print-queue
+npm install
+node server.js
+```
+
+The server listens on PORT (default 3000) and exposes `POST /run`.
+The JSON body fields are defined in that kit's `server.js`.
+
+## Verify
+
+From the repo root run `node smoke-test.js`. All 20 kits should pass.

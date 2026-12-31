@@ -1,5 +1,24 @@
-# Piece pricing for studio potters
+# 04-potter-cost
 
-Potters selling at markets. Kiln and labor costs are easy to miss. Protects margin on every piece sold.
+Computes a price from pottery cost inputs.
 
-Quick start: `npm install && node server.js`, then open http://localhost:3000
+## Sample output
+
+```
+Price: $50.40
+```
+
+## Run locally
+
+```bash
+cd 04-potter-cost
+npm install
+node server.js
+```
+
+The server listens on PORT (default 3000) and exposes `POST /run`.
+The JSON body fields are defined in that kit's `server.js`.
+
+## Verify
+
+From the repo root run `node smoke-test.js`. All 20 kits should pass.

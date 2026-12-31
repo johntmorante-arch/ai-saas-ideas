@@ -4,3 +4,6 @@ node_modules/
 *.zip
 .env
 .DS_Store
+*.sqlite-journal
+*.env
+npm-debug.log*

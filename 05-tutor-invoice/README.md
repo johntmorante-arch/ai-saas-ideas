@@ -1,5 +1,24 @@
-# Invoice text for private music tutors
+# 05-tutor-invoice
 
-Tutors billing families monthly. Chasing payment is awkward. Cuts monthly billing to a few minutes.
+Generates a tutoring invoice note.
 
-Quick start: `npm install && node server.js`, then open http://localhost:3000
+## Sample output
+
+```
+Lee family: 4 lessons x $45 = $180
+```
+
+## Run locally
+
+```bash
+cd 05-tutor-invoice
+npm install
+node server.js
+```
+
+The server listens on PORT (default 3000) and exposes `POST /run`.
+The JSON body fields are defined in that kit's `server.js`.
+
+## Verify
+
+From the repo root run `node smoke-test.js`. All 20 kits should pass.

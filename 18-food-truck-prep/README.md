@@ -1,5 +1,24 @@
-# Prep lists for food trucks
+# 18-food-truck-prep
 
-Small trucks guessing how much to prep. Less waste and fewer sold-out items.
+Computes prep weight for a food truck order.
 
-Quick start: `npm install && node server.js`, then open http://localhost:3000
+## Sample output
+
+```
+Prep 7.9 kg
+```
+
+## Run locally
+
+```bash
+cd 18-food-truck-prep
+npm install
+node server.js
+```
+
+The server listens on PORT (default 3000) and exposes `POST /run`.
+The JSON body fields are defined in that kit's `server.js`.
+
+## Verify
+
+From the repo root run `node smoke-test.js`. All 20 kits should pass.

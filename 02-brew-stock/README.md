@@ -1,5 +1,24 @@
-# Ingredient runway for microbreweries
+# 02-brew-stock
 
-Small brewers tracking malt and hops in spreadsheets. Running out stalls a brew day. Prevents missed brews from forgotten ingredients.
+Estimates how many weeks pale malt stock will last.
 
-Quick start: `npm install && node server.js`, then open http://localhost:3000
+## Sample output
+
+```
+Pale malt: 1.8 weeks left
+```
+
+## Run locally
+
+```bash
+cd 02-brew-stock
+npm install
+node server.js
+```
+
+The server listens on PORT (default 3000) and exposes `POST /run`.
+The JSON body fields are defined in that kit's `server.js`.
+
+## Verify
+
+From the repo root run `node smoke-test.js`. All 20 kits should pass.

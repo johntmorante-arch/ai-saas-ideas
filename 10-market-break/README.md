@@ -1,5 +1,24 @@
-# Break-even check for farmers market vendors
+# 10-market-break
 
-Vendors choosing which stalls are worth the fee. Drops money-losing market days.
+Computes units needed to break even.
 
-Quick start: `npm install && node server.js`, then open http://localhost:3000
+## Sample output
+
+```
+Sell 13 units to break even
+```
+
+## Run locally
+
+```bash
+cd 10-market-break
+npm install
+node server.js
+```
+
+The server listens on PORT (default 3000) and exposes `POST /run`.
+The JSON body fields are defined in that kit's `server.js`.
+
+## Verify
+
+From the repo root run `node smoke-test.js`. All 20 kits should pass.

@@ -1,5 +1,24 @@
-# Syrup planner for hobby beekeepers
+# 16-beekeeper-feed
 
-Small apiaries preparing autumn feed. Saves a second supply trip.
+Calculates syrup and sugar for bee feed.
 
-Quick start: `npm install && node server.js`, then open http://localhost:3000
+## Sample output
+
+```
+20 L syrup, about 17.8 kg sugar
+```
+
+## Run locally
+
+```bash
+cd 16-beekeeper-feed
+npm install
+node server.js
+```
+
+The server listens on PORT (default 3000) and exposes `POST /run`.
+The JSON body fields are defined in that kit's `server.js`.
+
+## Verify
+
+From the repo root run `node smoke-test.js`. All 20 kits should pass.

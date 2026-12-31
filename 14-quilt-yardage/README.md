@@ -1,5 +1,24 @@
-# Backing yardage for longarm quilters
+# 14-quilt-yardage
 
-Longarm services estimating customer quilts. Prevents short backing and rework.
+Calculates quilt panels and fabric yardage.
 
-Quick start: `npm install && node server.js`, then open http://localhost:3000
+## Sample output
+
+```
+2 panels, 4.44 yards
+```
+
+## Run locally
+
+```bash
+cd 14-quilt-yardage
+npm install
+node server.js
+```
+
+The server listens on PORT (default 3000) and exposes `POST /run`.
+The JSON body fields are defined in that kit's `server.js`.
+
+## Verify
+
+From the repo root run `node smoke-test.js`. All 20 kits should pass.
